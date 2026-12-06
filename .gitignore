@@ -46,3 +46,7 @@ android/app/${rootProject.buildDir}/
 # Local backup files
 *.backup
 *.before_*
+
+# Local backup files
+*.backup
+*.before_*
